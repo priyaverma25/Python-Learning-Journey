@@ -131,28 +131,28 @@
 # print(s2.school)
 
 # Changing a Class Variable
-class Student:
+# class Student:
     
-    school = "ABC School"
+#     school = "ABC School"
 
-Student.school = "XYZ School"
+# Student.school = "XYZ School"
 
-print(Student.school)
+# print(Student.school)
 
-# Example with Both Variables
+# # Example with Both Variables
 
-class Student:
+# class Student:
     
-    school = "ABC School"
+#     school = "ABC School"
 
-    def __init__(self, name):
-        self.name = name
+#     def __init__(self, name):
+#         self.name = name
 
-s1 = Student("Priya")
-s2 = Student("Rahul")
+# s1 = Student("Priya")
+# s2 = Student("Rahul")
 
-print(s1.name)
-print(s1.school)
+# print(s1.name)
+# print(s1.school)
 
-print(s2.name)
-print(s2.school)
+# print(s2.name)
+# print(s2.school)

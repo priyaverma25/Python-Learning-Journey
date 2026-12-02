@@ -148,18 +148,41 @@
 
  #  strings day 12
 
-fruit = "Mango"
-mangoLen = len(fruit) 
-print(mangoLen)
-print(fruit[0:4])
-print(fruit[1:4])
-print(fruit[:5])
-print(fruit[2:5])
-print(fruit[1:])
-print(fruit[0:-3])
-print(fruit[-5:-2])
-print(fruit[:len(fruit)-3])
-print(fruit[-1:len(fruit)-3])
+# fruit = "Mango"
+# mangoLen = len(fruit) 
+# print(mangoLen)
+# print(fruit[0:4])
+# print(fruit[1:4])
+# print(fruit[:5])
+# print(fruit[2:5])
+# print(fruit[1:])
+# print(fruit[0:-3])
+# print(fruit[-5:-2])
+# print(fruit[:len(fruit)-3])
+# print(fruit[-1:len(fruit)-3])
+  
+# Number Guessing Game
+import random
+
+print("Welcome to Number Guessing Game!")
+
+secret_number = random.randint(1, 100)
+attempts = 0
+
+while True:
+    guess = int(input("Guess a number between 1 and 100: "))
+    attempts += 1
+
+    if guess == secret_number:
+        print("Congratulations! You guessed it correctly.")
+        print("Total attempts:", attempts)
+        break
+
+    elif guess < secret_number:
+        print("Too low! Try again.")
+
+    else:
+        print("Too high! Try again.")
   
 
 
