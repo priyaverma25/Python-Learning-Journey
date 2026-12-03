@@ -162,27 +162,36 @@
 # print(fruit[-1:len(fruit)-3])
   
 # Number Guessing Game
-import random
+# import random
 
-print("Welcome to Number Guessing Game!")
+# print("Welcome to Number Guessing Game!")
 
-secret_number = random.randint(1, 100)
-attempts = 0
+# secret_number = random.randint(1, 100)
+# attempts = 0
 
-while True:
-    guess = int(input("Guess a number between 1 and 100: "))
-    attempts += 1
+# while True:
+#     guess = int(input("Guess a number between 1 and 100: "))
+#     attempts += 1
 
-    if guess == secret_number:
-        print("Congratulations! You guessed it correctly.")
-        print("Total attempts:", attempts)
-        break
+#     if guess == secret_number:
+#         print("Congratulations! You guessed it correctly.")
+#         print("Total attempts:", attempts)
+#         break
 
-    elif guess < secret_number:
-        print("Too low! Try again.")
+#     elif guess < secret_number:
+#         print("Too low! Try again.")
 
-    else:
-        print("Too high! Try again.")
+#     else:
+#         print("Too high! Try again.")
+  
+
+# Even or Odd Number
+num = int(input("Enter a number: "))
+
+if num % 2 == 0:
+    print("Even Number")
+else:
+    print("Odd Number")
   
 
 
