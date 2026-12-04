@@ -186,14 +186,34 @@
   
 
 # Even or Odd Number
-num = int(input("Enter a number: "))
+# num = int(input("Enter a number: "))
 
-if num % 2 == 0:
-    print("Even Number")
-else:
-    print("Odd Number")
+# if num % 2 == 0:
+#     print("Even Number")
+# else:
+#     print("Odd Number")
   
 
+
+# Python Error Handling
+
+try:
+    num1 = int(input("Enter first number: "))
+    num2 = int(input("Enter second number: "))
+
+    result = num1 / num2
+
+except ZeroDivisionError:
+    print("Error: Cannot divide by zero!")
+
+except ValueError:
+    print("Error: Please enter valid numbers.")
+
+else:
+    print("Result:", result)
+
+finally:
+    print("Program execution completed.")
 
 
 
