@@ -197,25 +197,61 @@
 
 # Python Error Handling
 
-try:
-    num1 = int(input("Enter first number: "))
-    num2 = int(input("Enter second number: "))
+# try:
+#     num1 = int(input("Enter first number: "))
+#     num2 = int(input("Enter second number: "))
 
-    result = num1 / num2
+#     result = num1 / num2
 
-except ZeroDivisionError:
-    print("Error: Cannot divide by zero!")
+# except ZeroDivisionError:
+#     print("Error: Cannot divide by zero!")
 
-except ValueError:
-    print("Error: Please enter valid numbers.")
+# except ValueError:
+#     print("Error: Please enter valid numbers.")
 
-else:
-    print("Result:", result)
+# else:
+#     print("Result:", result)
 
-finally:
-    print("Program execution completed.")
+# finally:
+#     print("Program execution completed.")
 
 
+
+# Python Dictionary Methods
+
+my_dict = {"name": "Priya", "age": 20}
+
+# update()
+my_dict.update({"city": "India"})
+print("Update:", my_dict)
+
+# get()
+print("Get:", my_dict.get("name"))
+
+# pop()
+my_dict.pop("age")
+print("Pop:", my_dict)
+
+# keys()
+print("Keys:", my_dict.keys())
+
+# values()
+print("Values:", my_dict.values())
+
+# items()
+print("Items:", my_dict.items())
+
+# setdefault()
+my_dict.setdefault("course", "B.Tech")
+print("Setdefault:", my_dict)
+
+# copy()
+new_dict = my_dict.copy()
+print("Copy:", new_dict)
+
+# clear()
+new_dict.clear()
+print("Clear:", new_dict)
 
 
 
