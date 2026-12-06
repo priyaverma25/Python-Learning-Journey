@@ -219,41 +219,50 @@
 
 # Python Dictionary Methods
 
-my_dict = {"name": "Priya", "age": 20}
+# my_dict = {"name": "Priya", "age": 20}
 
-# update()
-my_dict.update({"city": "India"})
-print("Update:", my_dict)
+# # update()
+# my_dict.update({"city": "India"})
+# print("Update:", my_dict)
 
-# get()
-print("Get:", my_dict.get("name"))
+# # get()
+# print("Get:", my_dict.get("name"))
 
-# pop()
-my_dict.pop("age")
-print("Pop:", my_dict)
+# # pop()
+# my_dict.pop("age")
+# print("Pop:", my_dict)
 
-# keys()
-print("Keys:", my_dict.keys())
+# # keys()
+# print("Keys:", my_dict.keys())
 
-# values()
-print("Values:", my_dict.values())
+# # values()
+# print("Values:", my_dict.values())
 
-# items()
-print("Items:", my_dict.items())
+# # items()
+# print("Items:", my_dict.items())
 
-# setdefault()
-my_dict.setdefault("course", "B.Tech")
-print("Setdefault:", my_dict)
+# # setdefault()
+# my_dict.setdefault("course", "B.Tech")
+# print("Setdefault:", my_dict)
 
-# copy()
-new_dict = my_dict.copy()
-print("Copy:", new_dict)
+# # copy()
+# new_dict = my_dict.copy()
+# print("Copy:", new_dict)
 
-# clear()
-new_dict.clear()
-print("Clear:", new_dict)
+# # clear()
+# new_dict.clear()
+# print("Clear:", new_dict)
 
 
+# Positive, Negative or Zero
+num = int(input("Enter a number: "))
+
+if num > 0:
+    print("Positive Number")
+elif num < 0:
+    print("Negative Number")
+else:
+    print("Zero")
 
 
 
