@@ -254,16 +254,25 @@
 # print("Clear:", new_dict)
 
 
-# Positive, Negative or Zero
-num = int(input("Enter a number: "))
+# Positive, Negative or Zero8
 
-if num > 0:
-    print("Positive Number")
-elif num < 0:
-    print("Negative Number")
+# num = int(input("Enter a number: "))
+
+# if num > 0:
+#     print("Positive Number")
+# elif num < 0:
+#     print("Negative Number")
+# else:
+#     print("Zero")
+
+# Find the Largest of Two Numbers
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+if a > b:
+    print("Largest:", a)
 else:
-    print("Zero")
-
+    print("Largest:", b)
 
 
 
