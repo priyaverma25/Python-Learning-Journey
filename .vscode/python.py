@@ -266,14 +266,21 @@
 #     print("Zero")
 
 # Find the Largest of Two Numbers
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
+# a = int(input("Enter first number: "))
+# b = int(input("Enter second number: "))
 
-if a > b:
-    print("Largest:", a)
+# if a > b:
+#     print("Largest:", a)
+# else:
+#     print("Largest:", b)
+
+# Check Voting Eligibility
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("Eligible to Vote")
 else:
-    print("Largest:", b)
-
+    print("Not Eligible")
 
 
 
