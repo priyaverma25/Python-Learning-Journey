@@ -275,14 +275,19 @@
 #     print("Largest:", b)
 
 # Check Voting Eligibility
-age = int(input("Enter your age: "))
+# age = int(input("Enter your age: "))
 
-if age >= 18:
-    print("Eligible to Vote")
-else:
-    print("Not Eligible")
+# if age >= 18:
+#     print("Eligible to Vote")
+# else:
+#     print("Not Eligible")
 
 
+# Multiplication Table
+num = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    print(num, "x", i, "=", num * i)
 
 
 
