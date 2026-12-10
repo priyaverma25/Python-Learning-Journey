@@ -284,12 +284,21 @@
 
 
 # Multiplication Table
+# num = int(input("Enter a number: "))
+
+# for i in range(1, 11):
+#     print(num, "x", i, "=", num * i)
+
+
+# Calculate Factorial
+
 num = int(input("Enter a number: "))
+fact = 1
 
-for i in range(1, 11):
-    print(num, "x", i, "=", num * i)
+for i in range(1, num + 1):
+    fact = fact * i
 
-
+print("Factorial:", fact)
 
 
 
