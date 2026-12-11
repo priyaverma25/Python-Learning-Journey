@@ -292,14 +292,20 @@
 
 # Calculate Factorial
 
-num = int(input("Enter a number: "))
-fact = 1
+# num = int(input("Enter a number: "))
+# fact = 1
 
-for i in range(1, num + 1):
-    fact = fact * i
+# for i in range(1, num + 1):
+#     fact = fact * i
 
-print("Factorial:", fact)
+# print("Factorial:", fact)
 
+# Check Leap Year
+year = int(input("Enter year: "))
 
+if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
+    print("Leap Year")
+else:
+    print("Not a Leap Year")
 
 
