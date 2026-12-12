@@ -301,11 +301,17 @@
 # print("Factorial:", fact)
 
 # Check Leap Year
-year = int(input("Enter year: "))
+# year = int(input("Enter year: "))
 
-if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
-    print("Leap Year")
-else:
-    print("Not a Leap Year")
+# if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
+#     print("Leap Year")
+# else:
+#     print("Not a Leap Year")
 
+# Reverse a Number
 
+num = input("Enter a number: ")
+
+reverse = num[::-1]
+
+print("Reversed Number:", reverse)
