@@ -310,8 +310,16 @@
 
 # Reverse a Number
 
-num = input("Enter a number: ")
+# num = input("Enter a number: ")
 
-reverse = num[::-1]
+# reverse = num[::-1]
 
-print("Reversed Number:", reverse)
+# print("Reversed Number:", reverse)
+
+# Count Digits in a Number
+num = int(input("Enter a number: "))
+
+count = len(str(abs(num)))
+
+print("Total Digits:", count)
+
