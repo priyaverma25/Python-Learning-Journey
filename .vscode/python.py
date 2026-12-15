@@ -317,9 +317,15 @@
 # print("Reversed Number:", reverse)
 
 # Count Digits in a Number
+# num = int(input("Enter a number: "))
+
+# count = len(str(abs(num)))
+
+# print("Total Digits:", count)
+
+# Find the Square of a Number
 num = int(input("Enter a number: "))
 
-count = len(str(abs(num)))
+square = num ** 2
 
-print("Total Digits:", count)
-
+print("Square:", square)
