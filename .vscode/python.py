@@ -285,47 +285,44 @@
 
 # Multiplication Table
 # num = int(input("Enter a number: "))
-
 # for i in range(1, 11):
 #     print(num, "x", i, "=", num * i)
 
 
 # Calculate Factorial
-
 # num = int(input("Enter a number: "))
 # fact = 1
-
 # for i in range(1, num + 1):
 #     fact = fact * i
-
 # print("Factorial:", fact)
 
 # Check Leap Year
 # year = int(input("Enter year: "))
-
 # if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
 #     print("Leap Year")
 # else:
 #     print("Not a Leap Year")
 
 # Reverse a Number
-
 # num = input("Enter a number: ")
-
 # reverse = num[::-1]
-
 # print("Reversed Number:", reverse)
 
 # Count Digits in a Number
 # num = int(input("Enter a number: "))
-
 # count = len(str(abs(num)))
-
 # print("Total Digits:", count)
 
 # Find the Square of a Number
+# num = int(input("Enter a number: "))
+# square = num ** 2
+# print("Square:", square)
+
+# Check Divisibility by 5
 num = int(input("Enter a number: "))
 
-square = num ** 2
+if num % 5 == 0:
+    print("Divisible by 5")
+else:
+    print("Not Divisible by 5")
 
-print("Square:", square)
