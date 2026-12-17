@@ -319,10 +319,18 @@
 # print("Square:", square)
 
 # Check Divisibility by 5
-num = int(input("Enter a number: "))
+# num = int(input("Enter a number: "))
+# if num % 5 == 0:
+#     print("Divisible by 5")
+# else:
+#     print("Not Divisible by 5")
 
-if num % 5 == 0:
-    print("Divisible by 5")
+# Check Vowel or Consonant
+ch = input("Enter a character: ").lower()
+if ch in "aeiou" and len(ch) == 1:
+    print("Vowel")
+elif ch.isalpha() and len(ch) == 1:
+    print("Consonant")
 else:
-    print("Not Divisible by 5")
+    print("Invalid Input")
 
