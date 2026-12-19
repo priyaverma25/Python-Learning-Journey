@@ -335,13 +335,18 @@
 #     print("Invalid Input")
 
 # Check Vowel or Consonant
-ch = input("Enter a character: ").lower()
+# ch = input("Enter a character: ").lower()
+# if ch in "aeiou" and len(ch) == 1:
+#     print("Vowel")
+# elif ch.isalpha() and len(ch) == 1:
+#     print("Consonant")
+# else:
+#     print("Invalid Input")
 
-if ch in "aeiou" and len(ch) == 1:
-    print("Vowel")
-elif ch.isalpha() and len(ch) == 1:
-    print("Consonant")
-else:
-    print("Invalid Input")
-
+# Calculate Simple Interest
+p = float(input("Enter principal: "))
+r = float(input("Enter rate: "))
+t = float(input("Enter time: "))
+si = (p * r * t) / 100
+print("Simple Interest:", si)
 
