@@ -344,9 +344,17 @@
 #     print("Invalid Input")
 
 # Calculate Simple Interest
-p = float(input("Enter principal: "))
-r = float(input("Enter rate: "))
-t = float(input("Enter time: "))
-si = (p * r * t) / 100
-print("Simple Interest:", si)
+# p = float(input("Enter principal: "))
+# r = float(input("Enter rate: "))
+# t = float(input("Enter time: "))
+# si = (p * r * t) / 100
+# print("Simple Interest:", si)
+
+# Check Palindrome Number
+num = input("Enter a number: ")
+
+if num == num[::-1]:
+    print("Palindrome")
+else:
+    print("Not Palindrome")
 
