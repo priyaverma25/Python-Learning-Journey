@@ -351,10 +351,23 @@
 # print("Simple Interest:", si)
 
 # Check Palindrome Number
-num = input("Enter a number: ")
 
-if num == num[::-1]:
-    print("Palindrome")
+# num = input("Enter a number: ")
+
+# if num == num[::-1]:
+    # print("Palindrome")
+# else:
+    # print("Not Palindrome")
+
+
+# Find the Largest of Three Numbers
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+if a >= b and a >= c:
+    print("Largest:", a)
+elif b >= a and b >= c:
+    print("Largest:", b)
 else:
-    print("Not Palindrome")
-
+    print("Largest:", c)
