@@ -361,13 +361,21 @@
 
 
 # Find the Largest of Three Numbers
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
-c = int(input("Enter third number: "))
+# a = int(input("Enter first number: "))
+# b = int(input("Enter second number: "))
+# c = int(input("Enter third number: "))
 
-if a >= b and a >= c:
-    print("Largest:", a)
-elif b >= a and b >= c:
-    print("Largest:", b)
-else:
-    print("Largest:", c)
+# if a >= b and a >= c:
+#     print("Largest:", a)
+# elif b >= a and b >= c:
+#     print("Largest:", b)
+# else:
+#     print("Largest:", c)
+
+# Calculate Area of a Circle
+radius = float(input("Enter radius: "))
+
+area = 3.14 * radius * radius
+
+print("Area of Circle:", area)
+
