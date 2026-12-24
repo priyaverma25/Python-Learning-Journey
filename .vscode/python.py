@@ -373,9 +373,23 @@
 #     print("Largest:", c)
 
 # Calculate Area of a Circle
-radius = float(input("Enter radius: "))
+# radius = float(input("Enter radius: "))
 
-area = 3.14 * radius * radius
+# area = 3.14 * radius * radius
 
-print("Area of Circle:", area)
+# print("Area of Circle:", area)
 
+# duplicates value
+class Solution:
+    def deleteDuplicates(self, head):
+        current = head
+
+        while current and current.next:
+
+            if current.val == current.next.val:
+                current.next = current.next.next
+
+            else:
+                current = current.next
+
+        return head
