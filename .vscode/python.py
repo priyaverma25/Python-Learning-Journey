@@ -380,16 +380,47 @@
 # print("Area of Circle:", area)
 
 # duplicates value
-class Solution:
-    def deleteDuplicates(self, head):
-        current = head
+# class Solution:
+#     def deleteDuplicates(self, head):
+#         current = head
 
-        while current and current.next:
+#         while current and current.next:
 
-            if current.val == current.next.val:
-                current.next = current.next.next
+#             if current.val == current.next.val:
+#                 current.next = current.next.next
 
-            else:
-                current = current.next
+#             else:
+#                 current = current.next
 
-        return head
+#         return head
+
+# problem
+from typing import List
+
+def count_unique_subjects(teacher: List[List[int]]) -> List[List[int]]:
+    subjects = {}
+
+    for teacher_id, subject_id in teacher:
+        if teacher_id not in subjects:
+            subjects[teacher_id] = set()
+
+        subjects[teacher_id].add(subject_id)
+
+    result = []
+
+    for teacher_id, subject_ids in sorted(subjects.items()):
+        result.append([teacher_id, len(subject_ids)])
+
+    return result
+
+
+# Example
+teacher = [
+    [1, 101],
+    [1, 101],
+    [1, 102],
+    [2, 103],
+    [2, 104]
+]
+
+print(count_unique_subjects(teacher))
