@@ -395,32 +395,39 @@
 #         return head
 
 # problem
-from typing import List
+# from typing import List
 
-def count_unique_subjects(teacher: List[List[int]]) -> List[List[int]]:
-    subjects = {}
+# def count_unique_subjects(teacher: List[List[int]]) -> List[List[int]]:
+#     subjects = {}
 
-    for teacher_id, subject_id in teacher:
-        if teacher_id not in subjects:
-            subjects[teacher_id] = set()
+#     for teacher_id, subject_id in teacher:
+#         if teacher_id not in subjects:
+#             subjects[teacher_id] = set()
 
-        subjects[teacher_id].add(subject_id)
+#         subjects[teacher_id].add(subject_id)
 
-    result = []
+#     result = []
 
-    for teacher_id, subject_ids in sorted(subjects.items()):
-        result.append([teacher_id, len(subject_ids)])
+#     for teacher_id, subject_ids in sorted(subjects.items()):
+#         result.append([teacher_id, len(subject_ids)])
 
-    return result
+#     return result
 
 
-# Example
-teacher = [
-    [1, 101],
-    [1, 101],
-    [1, 102],
-    [2, 103],
-    [2, 104]
-]
+# # Example
+# teacher = [
+#     [1, 101],
+#     [1, 101],
+#     [1, 102],
+#     [2, 103],
+#     [2, 104]
+# ]
 
-print(count_unique_subjects(teacher))
+# print(count_unique_subjects(teacher))
+
+# Simple Example
+numbers = [1, 2, 3, 4, 5]
+
+square = {x: x**2 for x in numbers}
+
+print(square)
