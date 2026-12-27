@@ -426,8 +426,9 @@
 # print(count_unique_subjects(teacher))
 
 # Simple Example
-numbers = [1, 2, 3, 4, 5]
 
-square = {x: x**2 for x in numbers}
 
-print(square)
+# Python Basic Program
+name = input("Enter your name: ")
+print("Hello", name)
+print("Welcome to Python Programming!")
