@@ -428,7 +428,16 @@
 # Simple Example
 
 
-# Python Basic Program
-name = input("Enter your name: ")
-print("Hello", name)
-print("Welcome to Python Programming!")
+# # Python Basic Program
+# name = input("Enter your name: ")
+# print("Hello", name)
+# print("Welcome to Python Programming!")
+
+
+# Python Program
+num = int(input("Enter a number: "))
+
+if num % 2 == 0:
+    print("Even Number")
+else:
+    print("Odd Number")
