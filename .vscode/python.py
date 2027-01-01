@@ -435,9 +435,40 @@
 
 
 # Python Program
-num = int(input("Enter a number: "))
+# num = int(input("Enter a number: "))
 
-if num % 2 == 0:
-    print("Even Number")
+# if num % 2 == 0:
+#     print("Even Number")
+# else:
+#     print("Odd Number")
+
+
+# Student Grade Calculator
+print("===== Student Grade Calculator =====")
+
+name = input("Enter student name: ")
+
+marks = []
+
+for i in range(1, 6):
+    m = float(input(f"Enter subject {i} marks: "))
+    marks.append(m)
+
+total = sum(marks)
+percentage = total / 5
+
+print("\n----- Result -----")
+print("Name:", name)
+print("Total Marks:", total)
+print("Percentage:", percentage, "%")
+
+if percentage >= 90:
+    print("Grade: A+")
+elif percentage >= 75:
+    print("Grade: A")
+elif percentage >= 60:
+    print("Grade: B")
+elif percentage >= 40:
+    print("Grade: C")
 else:
-    print("Odd Number")
+    print("Grade: Fail")
