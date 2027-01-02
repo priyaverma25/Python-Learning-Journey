@@ -444,31 +444,55 @@
 
 
 # Student Grade Calculator
-print("===== Student Grade Calculator =====")
+# print("===== Student Grade Calculator =====")
 
-name = input("Enter student name: ")
+# name = input("Enter student name: ")
 
-marks = []
+# marks = []
 
-for i in range(1, 6):
-    m = float(input(f"Enter subject {i} marks: "))
-    marks.append(m)
+# for i in range(1, 6):
+#     m = float(input(f"Enter subject {i} marks: "))
+#     marks.append(m)
 
-total = sum(marks)
-percentage = total / 5
+# total = sum(marks)
+# percentage = total / 5
 
-print("\n----- Result -----")
-print("Name:", name)
-print("Total Marks:", total)
-print("Percentage:", percentage, "%")
+# print("\n----- Result -----")
+# print("Name:", name)
+# print("Total Marks:", total)
+# print("Percentage:", percentage, "%")
 
-if percentage >= 90:
-    print("Grade: A+")
-elif percentage >= 75:
-    print("Grade: A")
-elif percentage >= 60:
-    print("Grade: B")
-elif percentage >= 40:
-    print("Grade: C")
-else:
-    print("Grade: Fail")
+# if percentage >= 90:
+#     print("Grade: A+")
+# elif percentage >= 75:
+#     print("Grade: A")
+# elif percentage >= 60:
+#     print("Grade: B")
+# elif percentage >= 40:
+#     print("Grade: C")
+# else:
+#     print("Grade: Fail")
+
+
+
+# Salary Category Counter
+salaries = [15000, 25000, 45000, 60000, 18000, 75000]
+
+low = 0
+average = 0
+high = 0
+
+for salary in salaries:
+    if salary < 20000:
+        low += 1
+    elif salary <= 50000:
+        average += 1
+    else:
+        high += 1
+
+print("Salary Categories")
+print("-----------------")
+print("Low Salary:", low)
+print("Average Salary:", average)
+print("High Salary:", high)
+
